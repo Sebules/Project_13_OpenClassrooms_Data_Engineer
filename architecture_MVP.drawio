@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="NH7PJCdEYiNrxg6-Idgv">
-    <mxGraphModel dx="2482" dy="2449" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1459" dy="1658" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -35,7 +35,7 @@
           <mxGeometry height="110" width="190" x="205.69" y="645" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-60" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;dashed=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
-          <mxGeometry height="840" width="200" x="560" y="-410" as="geometry" />
+          <mxGeometry height="889" width="200" x="560" y="-410" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;dashed=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
           <mxGeometry height="435" width="248" x="150" y="80" as="geometry" />
@@ -192,7 +192,7 @@
           <mxGeometry height="49" width="53" x="417" y="-150" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="* : réutilisation du POC&lt;div&gt;** :&amp;nbsp;au choix selon la configuration&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="190" x="577.14" y="534" as="geometry" />
+          <mxGeometry height="30" width="190" x="577.14" y="544" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-78" edge="1" parent="1" source="bIxWSobO46ykW8PFstbW-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.049;entryY=0.503;entryDx=0;entryDy=0;entryPerimeter=0;" target="bIxWSobO46ykW8PFstbW-14" value="">
           <mxGeometry relative="1" x="0.0569" as="geometry">
@@ -254,7 +254,7 @@
           <mxGeometry height="44.51" width="36.26" x="-185" y="-288" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=default;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Base de données managée&lt;div&gt;(sauvegarde automatique)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="49" width="148.45" x="588" y="430" as="geometry" />
+          <mxGeometry height="49" width="148.45" x="588" y="479" as="geometry" />
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="si résultats insuffisants dans la base" vertex="1">
           <mxGeometry height="39" width="99" x="180" y="-145" as="geometry" />
@@ -371,6 +371,15 @@
         </mxCell>
         <mxCell id="bIxWSobO46ykW8PFstbW-168" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fillColor=none;rotation=90;" value="consultation web" vertex="1">
           <mxGeometry height="30" width="120" x="64.5" y="-52.5" as="geometry" />
+        </mxCell>
+        <mxCell id="8Fm70Abyig6dOEqoAXbN-1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="données brutes" vertex="1">
+          <mxGeometry height="70" width="99" x="609.5" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="8Fm70Abyig6dOEqoAXbN-4" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="8Fm70Abyig6dOEqoAXbN-1" value="">
+          <mxGeometry relative="1" x="0.0859" as="geometry">
+            <mxPoint x="286.69" y="374.5" as="sourcePoint" />
+            <mxPoint x="659.5" y="393" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
